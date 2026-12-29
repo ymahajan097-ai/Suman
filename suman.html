@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SHUMA - Bicycle Servicing</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Bootstrap Icons + font for card titles -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Font for Mechanic section -->
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,400;125,500;125,800&display=swap"
+    rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="suman.css">
+
+  <!-- Mechanic section CSS (keep after suman.css) -->
+  <link rel="stylesheet" href="mechanic.css">
+
+</head>
+
+<body>
+
+  <!-- Envato Top Bar -->
+  <div class="top-bar">
+    <div class="envato-logo">⚡ envato market</div>
+    <button>Buy now</button>
+  </div>
+
+  <!-- Address and Social Bar -->
+  <div class="info-bar">
+
+    <div class="address">
+      📍 1200 Main St. Santa Rosa, CA 93541
+    </div>
+
+    <div class="social">
+      <span>f</span>
+      <span>𝕏</span>
+      <span>◎</span>
+      <span>▶</span>
+      <span>✉</span>
+    </div>
+
+  </div>
+
+  <!-- Main Hero Section -->
+  <section class="hero">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+      <div class="logo">
+        <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/logo.png.webp" alt="">
+      </div>
+
+      <button class="menu-toggle" id="menuToggle">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Company</a></li>
+        <li><a href="#">Shop ⌄</a></li>
+        <li><a href="#">Pages ⌄</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+
+      <div class="cart">
+        $0 ♙
+      </div>
+
+    </nav>
+
+    <!-- HERO SLIDER -->
+    <div class="slider">
+
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <div class="slide-content">
+
+          <h1>
+            Bicycle Servicing
+            <span>On-Site Skilled<br>Bike Mechanics</span>
+          </h1>
+
+          <p>
+            Performance built to handle any terrain and riding style
+          </p>
+
+          <a href="#" class="hero-btn">
+            Get In Touch →
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+        <div class="slide-content">
+
+          <h1>
+            Ride without limits
+            <span>High Performance<br>Electric Bicycles</span>
+          </h1>
+
+          <p>
+            Performance built to handle any terrain and riding style
+          </p>
+
+          <a href="#" class="hero-btn">
+            Shop Bikes →
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide">
+        <div class="slide-content">
+
+          <h1>
+            California's Premier
+            <span>Electric Bicycle<br>Superstore</span>
+          </h1>
+
+          <p>
+            Performance built to handle any terrain and riding style
+          </p>
+
+          <a href="#" class="hero-btn">
+            Shop Bikes →
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Hero Previous Button -->
+      <button class="arrow prev" id="prev">
+        &#10094;
+      </button>
+
+      <!-- Hero Next Button -->
+      <button class="arrow next" id="next">
+        &#10095;
+      </button>
+
+      <!-- Hero Slider Dots -->
+      <div class="dots">
+        <span class="dot active" data-slide="0"></span>
+        <span class="dot" data-slide="1"></span>
+        <span class="dot" data-slide="2"></span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+         CATEGORY IMAGE SLIDER
+    ========================== -->
+
+  <section class="category-section">
+
+    <div class="category-slider">
+
+      <div class="swiper categorySwiper">
+
+        <div class="swiper-wrapper">
+
+          <!-- Card 1 -->
+          <div class="swiper-slide">
+            <div class="category-card">
+
+              <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/tax-image-2.jpg" alt="Electric">
+
+              <i class="bi bi-lightning-charge-fill category-icon"></i>
+
+              <div class="card-content">
+                <h5>Electric</h5>
+                <p>Shop Now <span>&rarr;</span></p>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="swiper-slide">
+            <div class="category-card">
+
+              <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/tax-gravel.jpg" alt="Gravel">
+
+              <i class="bi bi-signpost-split-fill category-icon"></i>
+
+              <div class="card-content">
+                <h5>Gravel</h5>
+                <p>Shop Now <span>&rarr;</span></p>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="swiper-slide">
+            <div class="category-card">
+
+              <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/mountain-tax.jpg"
+                alt="Mountain">
+
+              <i class="bi bi-triangle-fill category-icon"></i>
+
+              <div class="card-content">
+                <h5>Mountain</h5>
+                <p>Shop Now <span>&rarr;</span></p>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="swiper-slide">
+            <div class="category-card">
+
+              <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/tax-urban.jpg" alt="Urban">
+
+              <i class="bi bi-buildings-fill category-icon"></i>
+
+              <div class="card-content">
+                <h5>Urban</h5>
+                <p>Shop Now <span>&rarr;</span></p>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="swiper-slide">
+            <div class="category-card">
+
+              <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/tax-apparel.jpg" alt="Apparel">
+
+              <i class="bi bi-person-standing category-icon"></i>
+
+              <div class="card-content">
+                <h5>Apparel</h5>
+                <p>Shop Now <span>&rarr;</span></p>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="swiper-slide">
+            <div class="category-card">
+
+              <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/tax-helmet.jpg"
+                alt="Helmets &amp; Gear">
+
+              <i class="bi bi-shield-fill category-icon"></i>
+
+              <div class="card-content">
+                <h5>Helmets &amp; Gear</h5>
+                <p>Shop Now <span>&rarr;</span></p>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="swiper-slide">
+            <div class="category-card">
+
+              <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/feature-4.jpg"
+                alt="Parts &amp; Components">
+
+              <i class="bi bi-gear-fill category-icon"></i>
+
+              <div class="card-content">
+                <h5>Parts &amp; Components</h5>
+                <p>Shop Now <span>&rarr;</span></p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Category Previous Button -->
+      <div class="swiper-button-prev"></div>
+
+      <!-- Category Next Button -->
+      <div class="swiper-button-next"></div>
+
+    </div>
+
+  </section>
+
+
+  <section class="bike-section py-5">
+    <div class="container">
+
+      <p class="bike-eyebrow mb-2">Featured Bicycles</p>
+      <h2 class="bike-heading mb-5">Our Most<br>Advanced Lineup</h2>
+
+      <div class="bike-slider" id="bikeSlider">
+
+        <button class="slider-btn slider-btn-prev" type="button" aria-label="Previous bikes">
+          <i class="bi bi-chevron-left"></i>
+        </button>
+
+        <div class="slider-viewport">
+          <div class="slider-track">
+
+            <!-- Card 1 -->
+            <div class="slider-item">
+              <article class="bike-card">
+                <div class="bike-img-wrap">
+                  <span class="badge-sale">SALE!</span>
+                  <img
+                    src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/green-bike-reverse-500x450.jpg"
+                    alt="Cruiser electric bike" class="bike-img">
+                </div>
+                <h3 class="bike-name">Cail Cruiser</h3>
+                <div class="bike-rating">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                  <span class="review-count">(1 Review)</span>
+                </div>
+                <p class="bike-price">$1,999 <del>$2,300</del></p>
+                <p class="bike-type">Electric Fat Bike</p>
+                <ul class="bike-specs">
+                  <li><i class="bi bi-speedometer2"></i> 32 mph</li>
+                  <li><i class="bi bi-signpost-split"></i> 45 Mi</li>
+                  <li><i class="bi bi-lightning-charge"></i> 48V/18AH</li>
+                </ul>
+              </article>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="slider-item">
+              <article class="bike-card">
+                <div class="bike-img-wrap">
+                  <span class="badge-sale">SALE!</span>
+                  <span class="badge-new">NEW ARRIVAL</span>
+                  <img
+                    src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/bike-position-800x650.jpg.webp"
+                    alt="City Surfer electric bike" class="bike-img">
+                </div>
+                <h3 class="bike-name">City Surfer</h3>
+                <div class="bike-rating">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <span class="review-count">(1 Review)</span>
+                </div>
+                <p class="bike-price">$2,300 <del>$3,200</del></p>
+                <p class="bike-type">Electric Urban Bike</p>
+                <ul class="bike-specs">
+                  <li><i class="bi bi-speedometer2"></i> 32 mph</li>
+                  <li><i class="bi bi-signpost-split"></i> 45 Mi</li>
+                  <li><i class="bi bi-lightning-charge"></i> 48V/18AH</li>
+                </ul>
+              </article>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="slider-item">
+              <article class="bike-card">
+                <div class="bike-img-wrap">
+                  <img
+                    src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/purple-bike-reverse-500x450.jpg"
+                    alt="Lunar Eclipse electric bike" class="bike-img">
+                </div>
+                <h3 class="bike-name">Lunar Eclipse</h3>
+                <div class="bike-rating">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <span class="review-count">(1 Review)</span>
+                </div>
+                <p class="bike-price">$3,499</p>
+                <p class="bike-type">Electric Urban Bike</p>
+                <ul class="bike-specs">
+                  <li><i class="bi bi-speedometer2"></i> 32 mph</li>
+                  <li><i class="bi bi-signpost-split"></i> 45 Mi</li>
+                  <li><i class="bi bi-lightning-charge"></i> 48V/18AH</li>
+                </ul>
+              </article>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="slider-item">
+              <article class="bike-card">
+                <div class="bike-img-wrap">
+                  <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/reverse-bike-500x450.jpg"
+                    alt="Mark IV electric bike" class="bike-img">
+                </div>
+                <h3 class="bike-name">Mark IV</h3>
+                <div class="bike-rating">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                  <span class="review-count">(1 Review)</span>
+                </div>
+                <p class="bike-price">$2,500</p>
+                <p class="bike-type">Electric Urban Bike</p>
+                <ul class="bike-specs">
+                  <li><i class="bi bi-speedometer2"></i> 32 mph</li>
+                  <li><i class="bi bi-signpost-split"></i> 45 Mi</li>
+                  <li><i class="bi bi-lightning-charge"></i> 48V/18AH</li>
+                </ul>
+              </article>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="slider-item">
+              <article class="bike-card">
+                <div class="bike-img-wrap">
+                  <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/bike-6-rverse-500x450.jpg"
+                    alt="Road Streak electric bike" class="bike-img">
+                </div>
+                <h3 class="bike-name">Road Streak</h3>
+                <div class="bike-rating">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <span class="review-count">(1 Review)</span>
+                </div>
+                <p class="bike-price">$4,200</p>
+                <p class="bike-type">Electric Urban Bike</p>
+                <ul class="bike-specs">
+                  <li><i class="bi bi-speedometer2"></i> 32 mph</li>
+                  <li><i class="bi bi-signpost-split"></i> 45 Mi</li>
+                  <li><i class="bi bi-lightning-charge"></i> 48V/18AH</li>
+                </ul>
+              </article>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="slider-item">
+              <article class="bike-card">
+                <div class="bike-img-wrap">
+                  <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/revser-white-500x450.jpg"
+                    alt="Trail Blazer electric bike" class="bike-img">
+                </div>
+                <h3 class="bike-name">Santa Monika</h3>
+                <div class="bike-rating">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                  <span class="review-count">(1 Review)</span>
+                </div>
+                <p class="bike-price">$2,299</p>
+                <p class="bike-type">Electric Mountain Bike</p>
+                <ul class="bike-specs">
+                  <li><i class="bi bi-speedometer2"></i> 32 mph</li>
+                  <li><i class="bi bi-signpost-split"></i> 45 Mi</li>
+                  <li><i class="bi bi-lightning-charge"></i> 48V/18AH</li>
+                </ul>
+              </article>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="slider-item">
+              <article class="bike-card">
+                <div class="bike-img-wrap">
+                  <span class="badge-sale">SALE!</span>
+                  <img
+                    src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/bike-position-800x650.jpg.webp"
+                    alt="Metro Glide electric bike" class="bike-img">
+                </div>
+                <h3 class="bike-name">Santa Fe</h3>
+                <div class="bike-rating">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <span class="review-count">(1 Review)</span>
+                </div>
+                <p class="bike-price">$1,900 <del>$2,199</del></p>
+                <p class="bike-type">Electric Urban Bike</p>
+                <ul class="bike-specs">
+                  <li><i class="bi bi-speedometer2"></i> 32 mph</li>
+                  <li><i class="bi bi-signpost-split"></i> 45 Mi</li>
+                  <li><i class="bi bi-lightning-charge"></i> 48V/18AH</li>
+                </ul>
+              </article>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="slider-item">
+              <article class="bike-card">
+                <div class="bike-img-wrap">
+                  <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/bike-4-800x650.jpg.webp"
+                    alt="Sky Racer electric bike" class="bike-img">
+                </div>
+                <h3 class="bike-name">Star Ride</h3>
+                <div class="bike-rating">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <span class="review-count">(1 Review)</span>
+                </div>
+                <p class="bike-price">$3,600</p>
+                <p class="bike-type">Electric Road Bike</p>
+                <ul class="bike-specs">
+                  <li><i class="bi bi-speedometer2"></i> 32 mph</li>
+                  <li><i class="bi bi-signpost-split"></i> 45 Mi</li>
+                  <li><i class="bi bi-lightning-charge"></i> 48V/18AH</li>
+                </ul>
+              </article>
+            </div>
+
+            <!-- Card 9 -->
+            <div class="slider-item">
+              <article class="bike-card">
+                <div class="bike-img-wrap">
+                  <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/bike-8-800x650.jpg.webp"
+                    alt="Urban Spark electric bike" class="bike-img">
+                </div>
+                <h3 class="bike-name">Time Tracker</h3>
+                <div class="bike-rating">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                  <span class="review-count">(1 Review)</span>
+                </div>
+                <p class="bike-price">$2,900</p>
+                <p class="bike-type">Electric Urban Bike</p>
+                <ul class="bike-specs">
+                  <li><i class="bi bi-speedometer2"></i> 32 mph</li>
+                  <li><i class="bi bi-signpost-split"></i> 45 Mi</li>
+                  <li><i class="bi bi-lightning-charge"></i> 48V/18AH</li>
+                </ul>
+              </article>
+            </div>
+
+          </div>
+        </div>
+
+        <button class="slider-btn slider-btn-next" type="button" aria-label="Next bikes">
+          <i class="bi bi-chevron-right"></i>
+        </button>
+
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="#" class="btn btn-shop">Shop All Bikes <i class="bi bi-arrow-right ms-1"></i></a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =========================
+         MECHANIC HERO SECTION
+    ========================== -->
+
+  <section class="mech-wrap">
+    <div class="container-fluid mech-container">
+      <div class="mech-section">
+
+        <div class="row align-items-center g-0 mech-row">
+
+          <!-- Left: content -->
+          <div class="col-12 col-md-7 col-lg-6 mech-content">
+            <h2 class="mech-title">
+              <span class="mech-title-light">We Can Fix It</span>
+              On-Site Skilled Bike Mechanics
+            </h2>
+            <p class="mech-text">
+              Our team of experienced and knowledgeable mechanics are dedicated
+              to keeping your bike in top shape, so you can enjoy the ride
+              without any worries.
+            </p>
+            <a href="#appointment" class="btn mech-btn">
+              Schedule an Appointment
+              <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true">
+                <path d="M0 5h12M8 1l4 4-4 4" stroke="currentColor" stroke-width="1.6" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Right: icon grid (hidden below 768px) -->
+          <div class="col-md-5 col-lg-6 d-none d-md-flex justify-content-center justify-content-lg-end mech-image-col">
+            <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/icon-grid.png.webp"
+              alt="Service icons" class="mech-icon-grid img-fluid">
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="shop-gear py-5">
+    <div class="container">
+      <div class="row gy-5">
+
+        <!-- Left content -->
+        <div class="col-12 col-lg-5">
+          <p class="shop-gear__label">Parts &amp; Accessories</p>
+          <h2 class="shop-gear__title">Shop Gear<br>&amp; Accessories</h2>
+          <p class="shop-gear__text">
+            See our most popular and top selling picks, find hard to obtain
+            parts and components for all the major brands.
+          </p>
+
+          <ul class="shop-gear__list list-unstyled">
+            <li><a href="#"><i class="bi bi-tools"></i><span>Parts &amp; Components</span></a></li>
+            <li><a href="#"><i class="bi bi-person-workspace"></i><span>Helmets &amp; Gear</span></a></li>
+            <li><a href="#"><i class="bi bi-handbag"></i><span>Apparel</span></a></li>
+            <li><a href="#"><i class="bi bi-lightning-charge-fill"></i><span>Accessories</span></a></li>
+          </ul>
+        </div>
+
+        <!-- Products -->
+        <div class="col-12 col-lg-7">
+          <div class="row g-3 g-md-4">
+
+            <!-- Product 1 -->
+            <div class="col-6">
+              <div class="product-card">
+                <a href="#" class="product-card__img">
+                  <span class="badge-sale">Sale!</span>
+                  <span class="badge-new">New Arrival</span>
+                  <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/tire-1200x1000.jpg"
+                    alt="Max Grip Tire" class="img-fluid">
+                </a>
+                <h3 class="product-card__title"><a href="#">Max Grip Tire</a></h3>
+                <div class="product-card__rating">
+                  <div class="d-flex align-items-center gap-2 mb-1">
+                    <span class="text-warning small">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star"></i>
+                      <i class="bi bi-star"></i>
+                    </span>
+                    <small class="text-body-secondary">(1 Review)</small>
+                  </div>
+                </div>
+                <div class="product-card__price">$55 <del>$75</del></div>
+              </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-6">
+              <div class="product-card">
+                <a href="#" class="product-card__img">
+                  <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/saddle-800x650.jpg"
+                    alt="Racing Saddle" class="img-fluid">
+                </a>
+                <h3 class="product-card__title"><a href="#">Racing Saddle</a></h3>
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="text-warning small">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                    <i class="bi bi-star"></i>
+                  </span>
+                  <small class="text-body-secondary">(1 Review)</small>
+                </div>
+                <div class="product-card__price">$59</div>
+              </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-6">
+              <div class="product-card">
+                <a href="#" class="product-card__img">
+                  <span class="badge-sale">Sale!</span>
+                  <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/helmet-2-800x650.jpg"
+                    alt="Shuma Helmet" class="img-fluid">
+                </a>
+                <h3 class="product-card__title"><a href="#">Shuma Helmet</a></h3>
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="text-warning small">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                    <i class="bi bi-star"></i>
+                  </span>
+                  <small class="text-body-secondary">(1 Review)</small>
+                </div>
+                <div class="product-card__price">$55 <del>$75</del></div>
+              </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-6">
+              <div class="product-card">
+                <a href="#" class="product-card__img">
+                  <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/spring-800x650.jpg"
+                    alt="Shuma Rear Shock" class="img-fluid">
+                </a>
+                <h3 class="product-card__title"><a href="#">Shuma Rear Shock</a></h3>
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="text-warning small">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                    <i class="bi bi-star"></i>
+                  </span>
+                  <small class="text-body-secondary">(1 Review)</small>
+                </div>
+                <div class="product-card__price">$599</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== Newsletter ========== -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-10 col-lg-8 col-xl-7 text-center">
+          <p class="newsletter__label">Email Newsletter</p>
+          <h2 class="newsletter__title">Stay in the loop</h2>
+          <p class="newsletter__text">
+            Sign up to be notified of the latest bike releases, news and
+            exclusive promotions delivered right to your inbox.
+          </p>
+
+          <form class="newsletter__form d-flex align-items-center mx-auto" action="#" method="post">
+            <input type="email" class="form-control newsletter__input" placeholder="Your email address"
+              aria-label="Email address" required>
+            <button type="submit" class="btn newsletter__btn">Sign up</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Footer ========== -->
+  <footer class="site-footer">
+
+    <!-- Features bar -->
+    <div class="footer-features">
+      <div class="container">
+        <div class="row gy-2 text-center text-md-start">
+          <div class="col-12 col-md-4 d-flex align-items-center justify-content-center justify-content-md-start gap-2">
+            <i class="bi bi-truck"></i><span>Free Shipping On Orders Over $50</span>
+          </div>
+          <div class="col-12 col-md-4 d-flex align-items-center justify-content-center gap-2">
+            <i class="bi bi-shield-check"></i><span>60 Day Money Back Guarantee</span>
+          </div>
+          <div class="col-12 col-md-4 d-flex align-items-center justify-content-center justify-content-md-end gap-2">
+            <i class="bi bi-headset"></i><span>24/7 Live Support Team</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main footer -->
+    <div class="footer-main">
+      <div class="container">
+        <div class="row">
+
+          <!-- Brand -->
+          <div class="col-12 col-lg-4 footer-brand">
+            <a href="#" class="footer-logo d-inline-block">
+              <img src="https://shuma.progressionstudios.com/wp-content/uploads/2023/06/logo.png" alt="Shuma" class="img-fluid">
+            </a>
+            <p class="footer-brand__text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus,
+              luctus nec ullamcorper mattis, pulvinar dapibus leo.
+            </p>
+            <ul class="footer-social list-unstyled d-flex gap-3 mb-0">
+              <li><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a></li>
+              <li><a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a></li>
+              <li><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a></li>
+              <li><a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a></li>
+              <li><a href="#" aria-label="Email"><i class="bi bi-envelope-fill"></i></a></li>
+            </ul>
+          </div>
+
+          <!-- Links -->
+          <div class="col-12 col-lg-8 footer-links">
+            <div class="row gy-4">
+
+              <div class="col-12 col-md-3">
+                <h4 class="footer-heading">Shop</h4>
+                <ul class="list-unstyled footer-list">
+                  <li><a href="#">All Bikes</a></li>
+                  <li><a href="#">Electric</a></li>
+                  <li><a href="#">Urban</a></li>
+                  <li><a href="#">Mountain</a></li>
+                </ul>
+              </div>
+
+              <div class="col-12 col-md-3">
+                <h4 class="footer-heading">Company</h4>
+                <ul class="list-unstyled footer-list">
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Get Support</a></li>
+                  <li><a href="#">Latest News</a></li>
+                  <li><a href="#">My Account</a></li>
+                </ul>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <h4 class="footer-heading">Contact</h4>
+                <ul class="list-unstyled footer-contact">
+                  <li><i class="bi bi-geo-alt-fill"></i><span>1200 Main St.<br>Santa Rosa, CA 93attributes</span></li>
+                  <li><i class="bi bi-telephone-fill"></i><span><a href="tel:+18881234567">+1 (888) 123 -
+                        4567</a></span></li>
+                  <li><i class="bi bi-envelope-fill"></i><span><a
+                        href="mailto:help@shuma-theme.com">help@shuma-theme.com</a></span></li>
+                  <li><i class="bi bi-clock-fill"></i><span>Mon - Sun: 8AM - 5PM</span></li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row gy-2 align-items-center text-center text-md-start">
+          <div class="col-12 col-md-6">
+            <small>All Rights Reserved. Developed by YourCompanyHere</small>
+          </div>
+          <div class="col-12 col-md-6 d-flex justify-content-center justify-content-md-end gap-2">
+            <img src="images/pay-1.png" alt="Visa" height="16">
+            <img src="images/pay-2.png" alt="Mastercard" height="16">
+            <img src="images/pay-3.png" alt="PayPal" height="16">
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <!-- Swiper JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Your External JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
